@@ -8,7 +8,7 @@ no reading of anything outside this repository.
 import os
 import sys
 
-JOKE = "I asked my smart speaker for something relaxing, so it read my bank balance back to me like a eulogy."
+JOKE = "I asked my smart speaker for something relaxing, so it read my bank balance like a eulogy."
 
 
 def main() -> int:
